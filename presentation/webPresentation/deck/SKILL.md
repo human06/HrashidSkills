@@ -9,10 +9,13 @@ A **deck** is one self-contained HTML file: every **frame** sits on one **world*
 
 Changing an existing deck (it has `<div id="world">`)? Follow [EDIT.md](EDIT.md) instead of the steps below.
 
+When asked to **open, show or preview slides**, use a local **live-reloading server** by default, not a `file://` URL. Read [PREVIEW.md](PREVIEW.md) for the bundled dependency-free server and how to keep it running. The exported deck remains a single offline HTML file.
+
 ## Read only what the task needs
 
 | Task | Read |
 |---|---|
+| Open, show or preview slides (live reload by default) | [PREVIEW.md](PREVIEW.md) |
 | Any new deck | this file, [STORY.md](STORY.md), [ARCHETYPES.md](ARCHETYPES.md) (open only the archetype snippets you pick), [ENGINE.md](ENGINE.md) |
 | Choose, switch or compare a design | [THEME.md](THEME.md), plus `references/<design>.md` for the design in use; [COMPARE.md](COMPARE.md) for comparisons |
 | Notes, presenter, Q&A backups, charts, print | [PRESENTING.md](PRESENTING.md) |
